@@ -1,0 +1,14 @@
+# BusinessManagementSystem 克隆后自动初始化指引
+
+先完整读取 AGENTS.md、AGENTS.repo.md、WORKLOOM_PRODUCT_CONTEXT.md 与 .agents/skills/business-management/SKILL.md。
+
+随后执行：
+node scripts/business-management.mjs doctor
+node scripts/business-management.mjs setup --client all
+node scripts/business-management.mjs init --demo
+node scripts/business-management.mjs catalog
+node scripts/business-management.mjs call status
+
+这些命令使用明确标识的 sandbox；已有配置冲突时保留用户文件。AI 模型来自当前宿主会话，按 claim → 结构化产物 → submit → tick → goal.report 推进，不要求额外模型 API key。模型不能替人批准报价、制造现场证据或宣布外发成功。
+
+页面任务启动 node scripts/business-management.mjs serve，在 1440px 和 390px 宽度实际操作并截图。平台兼容任务使用 pnpm setup:foundation / pnpm dev:foundation，数据库种子为 scripts/seed-smart-home.ts。发布和报告按 AGENTS.repo.md 的全部门禁执行。

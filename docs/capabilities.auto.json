@@ -1,0 +1,680 @@
+{
+ "schema": "workloom.capabilities/v2",
+ "repo": "business-management-system-orca",
+ "description": "全屋智能经营系统 ORCA · 门店线索、方案报价、项目交付与售后",
+ "generatedAt": "2026-12-08T18:20:53.371Z",
+ "demoPages": [
+  "service-front-b-mobile.html",
+  "service-front-b-pc.html",
+  "service-front-c.html",
+  "workloom-hotel-demo-c.html",
+  "workloom-hotel-demo-mobile.html",
+  "workloom-hotel-demo-pc.html"
+ ],
+ "shots": [],
+ "groups": [
+  {
+   "icon": "🏠",
+   "title": "全屋智能门店经营（默认入口）",
+   "items": [
+    {
+     "name": "响应式 AI 经营工作台",
+     "how": "`pnpm dev` → http://127.0.0.1:9443",
+     "desc": "八个工作区覆盖目标、渐进线索、客户、点位图、设计施工、合同、售后、岗位与门店产品",
+     "id": "cap:4703fc6e27ae1afa",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "业务操作契约 ×51",
+     "how": "`pnpm bm catalog` / `pnpm bm:mcp`",
+     "desc": "CLI/MCP/页面共用输入校验、租户范围、围栏、幂等与本地回执",
+     "id": "cap:e0d234db28230246",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "宿主模型工作流 ×5",
+     "how": "docs/AI-WORKBENCH.md",
+     "desc": "当前工作台模型 claim→submit；调度器不调用模型；外部事实按证据保留待办",
+     "id": "cap:97554ec3e2e05e57",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "数字岗位 ×27",
+     "how": "bundles/smart-home/library/workforce.json",
+     "desc": "岗位拥有已安装技能，准备任务输出准确对象版本与 SOP 摘要",
+     "id": "cap:7a8bb57ea980f629",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "行业技能 SOP ×49",
+     "how": "bundles/smart-home/skills/",
+     "desc": "固定流程执行本地业务对象；通用岗位任务输出分析/草稿/计划，人类与外部动作另行待办",
+     "id": "cap:dcc396cbe872567b",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "克隆后工作台配置",
+     "how": "`pnpm setup --client all`",
+     "desc": "生成当前项目 Codex/WorkBuddy 配置及千问办公导入 JSON；冲突保留，用户级配置不改",
+     "id": "cap:9e1a22322fad38d4",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "隔离门店业务回归",
+     "how": "`pnpm test:business`",
+     "desc": "以独立沙箱验证渠道、客户、设备、审批和交付",
+     "id": "cap:787d0d4c0f072e26",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "全屋智能行业背景",
+     "how": "工作台「门店与产品」",
+     "desc": "门店分区、客户体验路线、渠道规则与华为/Aqara 官方参考；公开参考不能充当授权或兼容证明",
+     "id": "cap:7bea93e6cf67382a",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    }
+   ]
+  },
+  {
+   "icon": "🖥",
+   "title": "继承平台三端入口（独立运行链）",
+   "items": [
+    {
+     "name": "PC 端 · B 端工作台",
+     "how": "`pnpm preview:all` → http://localhost:3000",
+     "desc": "经营主页/任务中心/规则中心/装配中心，目录描述不代表运行通过",
+     "id": "cap:efc238f197e83792",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "移动端 · B 端高保真",
+     "how": "`pnpm preview:all` → http://localhost:3001",
+     "desc": "6 页演示资产；运行状态须验收",
+     "id": "cap:64e75083b5a56f08",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "移动端 · C 端 AI 服务前台",
+     "how": "`pnpm preview:all` → http://localhost:3002",
+     "desc": "对话/服务/工单/消息入口；目录存在不代表已验证",
+     "id": "cap:7e18b4541eff34c4",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    }
+   ]
+  },
+  {
+   "icon": "📦",
+   "title": "继承与扩展的工程 Bundle 目录",
+   "items": [
+    {
+     "name": "bundles/ai-pm/",
+     "how": "见 bundles/ai-pm/ 目录",
+     "desc": "继承工程兼容资产；不是本产品默认门店行业",
+     "id": "cap:9791bd7bdf80b86a",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "bundles/hotel/",
+     "how": "见 bundles/hotel/ 目录",
+     "desc": "继承工程兼容资产；不是本产品默认门店行业",
+     "id": "cap:893dd4144db06429",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "bundles/smart-home/",
+     "how": "见 bundles/smart-home/ 目录",
+     "desc": "本产品默认行业包；全屋智能业务与数据契约",
+     "id": "cap:ef4f15865350e729",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    }
+   ]
+  },
+  {
+   "icon": "🧑‍💼",
+   "title": "继承平台的数字员工与数字人",
+   "items": [
+    {
+     "name": "数字员工中心（`/agents`）",
+     "how": "`pnpm preview:all` → http://localhost:3000/agents",
+     "desc": "继承平台的员工档案、围栏与任务入口；配置和运行状态须在目标工作区核实",
+     "id": "cap:bc99715907cc196e",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "织伴数字人（Live2D 常驻浮层）",
+     "how": "打开任一 PC 页面右下角；`pnpm preview:all`",
+     "desc": "全页面常驻数字人：语音播报 + 口型/表情/动作 + 三态（小角落 / 大形象 / 屏保）+ 记忆透明面板",
+     "id": "cap:cc2ad2f8c0f8a160",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "语音与口型引擎",
+     "how": "docs/voice-and-avatar-delivery-contract.md",
+     "desc": "TTS 音色映射 + 中文逐字开口度时间线 + 音频振幅驱动口型；人设/音色可切换",
+     "id": "cap:da969a06ab24497a",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "Live2D 渲染后端与资产",
+     "how": "apps/web/public/live2d/",
+     "desc": "pixi-live2d-display + Cubism core（MIT/官方 SDK）；换形象=换模型文件，驱动链路零改动",
+     "id": "cap:3ccb25ef5749f0f6",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    }
+   ]
+  },
+  {
+   "icon": "🖐",
+   "title": "操作电脑能力（本仓自带 · 可装生产工作站）",
+   "items": [
+    {
+     "name": "computer-use 三层感知入口",
+     "how": "`pnpm computer:preflight && pnpm computer:smoke`",
+     "desc": "浏览器 DOM / GUI 语义树 / 像素兜底；安装、权限及运行结果须预检",
+     "id": "cap:1a3475f87ce14c4b",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "HTTP 远程驱动 + MCP server",
+     "how": "`pnpm computer:serve` / `pnpm computer:mcp`",
+     "desc": "大脑/手分离：专用工作站被云端 Agent/CI 远程驱动（docs/computer-use-production.md）",
+     "id": "cap:5794b746b2484bd9",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    }
+   ]
+  },
+  {
+   "icon": "🤖",
+   "title": "继承平台引擎（目录发现，须独立验收）",
+   "items": [
+    {
+     "name": "围栏 DSL 引擎",
+     "how": "见 docs/capability-map.md L3",
+     "desc": "事前裁决：支持 in/contains_any 列表语义",
+     "id": "cap:7a113501c8acf872",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "技能保鲜环（下行分发）",
+     "how": "见 docs/capability-map.md L3",
+     "desc": "官方技能一键投放：五道预检 + L0/L1 静默/L2 审批 + 一键回滚 + 全事件留痕",
+     "id": "cap:4ff8e0af27135a83",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "L2 编排（ASK/QUEST）",
+     "how": "见 docs/capability-map.md L3",
+     "desc": "一句话目标自动拆解多步骤并派发",
+     "id": "cap:368c56ed6f0e2766",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "夜班自动运行",
+     "how": "见 docs/capability-map.md L3",
+     "desc": "离线任务推进，次日晨报",
+     "id": "cap:c2d4b66266f5f0bc",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "模型路由",
+     "how": "见 docs/capability-map.md L3",
+     "desc": "离线确定性模型，无密钥可跑",
+     "id": "cap:5b6b5f0ad0cf5988",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "五元事件 + RLS 隔离",
+     "how": "见 docs/capability-map.md L3",
+     "desc": "全链路可追溯、可验链",
+     "id": "cap:e707636175ba1a28",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "IM 渠道",
+     "how": "见 docs/capability-map.md L3",
+     "desc": "企微等出入站，审批卡片直达手机",
+     "id": "cap:9a37f0cbdce6ba66",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "C 端 AI 服务前台",
+     "how": "见 docs/capability-map.md L3",
+     "desc": "对话/已装配行业知识库/工单/SLA；行业适配器限定公开查询范围",
+     "id": "cap:11426c4c04680e6a",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "自动巡检",
+     "how": "见 docs/capability-map.md L3",
+     "desc": "异常发现→派发→处置闭环",
+     "id": "cap:3ab954c0f15b99e5",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "人审台",
+     "how": "见 docs/capability-map.md L3",
+     "desc": "必审事项人拍板，AI 不越权",
+     "id": "cap:6f53c5f04790f6e0",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    }
+   ]
+  },
+  {
+   "icon": "✅",
+   "title": "验证与质量（工程纪律）",
+   "items": [
+    {
+     "name": "项目配置初始化",
+     "how": "`pnpm setup`",
+     "desc": "本机工作台项目配置；平台安装另用 setup:foundation",
+     "id": "cap:675aa759f1430994",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "全屋智能业务回归",
+     "how": "`pnpm test:business`",
+     "desc": "正常/边界/错误/权限/并发/摘要/租约/回执回归；实际结果见本次报告",
+     "id": "cap:db01221732bc894f",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "主测试套件",
+     "how": "`pnpm suite`",
+     "desc": "数百条场景用例逐条执行",
+     "id": "cap:e2668fa2e16aba36",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "发布门禁",
+     "how": "`pnpm release:gate`",
+     "desc": "未全过禁止发布（硬性）",
+     "id": "cap:6a5047b97a3f75c0",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "五元事件验链",
+     "how": "`pnpm db:verify-chain`",
+     "desc": "事件链完整性校验",
+     "id": "cap:aeaf1dc697fa9bb9",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "Agent 能力巡游",
+     "how": "`pnpm agent:tour`",
+     "desc": "遍历登记能力的检查入口；覆盖与结果看本轮报告",
+     "id": "cap:8e7bf4efd0c1911c",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "环境自检",
+     "how": "`pnpm doctor`",
+     "desc": "一屏排查环境问题",
+     "id": "cap:6ec73d2f23bcd4fe",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    }
+   ]
+  },
+  {
+   "icon": "🎁",
+   "title": "演示与交付资产",
+   "items": [
+    {
+     "name": "继承演示资产 ×6",
+     "how": "docs/demo/",
+     "desc": "历史工程参考；全屋智能当前入口是本机经营工作台",
+     "id": "cap:9e966cf707555c47",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "官网静态站",
+     "how": "apps/site/index.html",
+     "desc": "对外产品故事",
+     "id": "cap:0cd9bdcd5775ef3f",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "继承公共技能目录 ×5",
+     "how": "skills/official/",
+     "desc": "公共开发与治理技能；默认门店岗位 SOP 以 smart-home 行业包为准",
+     "id": "cap:411c9dbce1a21ebe",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    },
+    {
+     "name": "Mock 数据体系",
+     "how": "mock/README.md",
+     "desc": "种子 + 离线模型 + 演示直登；显式模拟环境",
+     "id": "cap:b1ab4e4436bdbe4f",
+     "availability": {
+      "discoverable": true,
+      "callable": "unverified",
+      "verified": "unverified",
+      "environment": null,
+      "lastSuccess": null,
+      "evidence": null,
+      "reason": "仅目录与入口元数据；没有对应运行证据"
+     }
+    }
+   ]
+  }
+ ]
+}

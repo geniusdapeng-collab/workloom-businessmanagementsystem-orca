@@ -1,0 +1,210 @@
+{
+  "id": "smart-home-showroom",
+  "name": "蜀光智家·成都高新体验店 · 模拟数字岗位空间",
+  "theme": {
+    "floorA": "#DCE9E5",
+    "floorB": "#EDF4F1",
+    "wall": "#A9C8BE",
+    "accent": "#1D8D79",
+    "night": false
+  },
+  "grid": {
+    "w": 12,
+    "h": 10
+  },
+  "stations": [
+    {
+      "id": "station-store-ceo",
+      "x": 1,
+      "y": 1.2,
+      "kind": "desk"
+    },
+    {
+      "id": "station-growth-director",
+      "x": 3,
+      "y": 1.2,
+      "kind": "desk"
+    },
+    {
+      "id": "station-market-researcher",
+      "x": 5,
+      "y": 1.2,
+      "kind": "desk"
+    },
+    {
+      "id": "station-content-strategist",
+      "x": 7,
+      "y": 1.2,
+      "kind": "desk"
+    },
+    {
+      "id": "station-video-producer",
+      "x": 9,
+      "y": 1.2,
+      "kind": "desk"
+    },
+    {
+      "id": "station-social-publisher",
+      "x": 11,
+      "y": 1.2,
+      "kind": "desk"
+    },
+    {
+      "id": "station-lead-concierge",
+      "x": 1,
+      "y": 2.7,
+      "kind": "desk"
+    },
+    {
+      "id": "station-sales-consultant",
+      "x": 3,
+      "y": 2.7,
+      "kind": "desk"
+    },
+    {
+      "id": "station-solution-designer",
+      "x": 5,
+      "y": 2.7,
+      "kind": "desk"
+    },
+    {
+      "id": "station-survey-engineer",
+      "x": 7,
+      "y": 2.7,
+      "kind": "desk"
+    },
+    {
+      "id": "station-compatibility-engineer",
+      "x": 9,
+      "y": 2.7,
+      "kind": "desk"
+    },
+    {
+      "id": "station-quote-controller",
+      "x": 11,
+      "y": 2.7,
+      "kind": "desk"
+    },
+    {
+      "id": "station-project-manager",
+      "x": 1,
+      "y": 4.2,
+      "kind": "desk"
+    },
+    {
+      "id": "station-procurement-controller",
+      "x": 3,
+      "y": 4.2,
+      "kind": "desk"
+    },
+    {
+      "id": "station-installation-supervisor",
+      "x": 5,
+      "y": 4.2,
+      "kind": "desk"
+    },
+    {
+      "id": "station-commissioning-engineer",
+      "x": 7,
+      "y": 4.2,
+      "kind": "desk"
+    },
+    {
+      "id": "station-acceptance-auditor",
+      "x": 9,
+      "y": 4.2,
+      "kind": "desk"
+    },
+    {
+      "id": "station-aftercare-specialist",
+      "x": 11,
+      "y": 4.2,
+      "kind": "desk"
+    },
+    {
+      "id": "station-finance-controller",
+      "x": 1,
+      "y": 5.7,
+      "kind": "desk"
+    },
+    {
+      "id": "station-knowledge-steward",
+      "x": 3,
+      "y": 5.7,
+      "kind": "desk"
+    },
+    {
+      "id": "station-prospecting-specialist",
+      "x": 5,
+      "y": 5.7,
+      "kind": "monitor"
+    },
+    {
+      "id": "station-lead-enrichment-specialist",
+      "x": 7,
+      "y": 5.7,
+      "kind": "monitor"
+    },
+    {
+      "id": "station-appointment-coordinator",
+      "x": 9,
+      "y": 5.7,
+      "kind": "monitor"
+    },
+    {
+      "id": "station-sales-assistant",
+      "x": 11,
+      "y": 5.7,
+      "kind": "monitor"
+    },
+    {
+      "id": "station-sales-coach",
+      "x": 1,
+      "y": 7.2,
+      "kind": "monitor"
+    },
+    {
+      "id": "station-business-operations-assistant",
+      "x": 3,
+      "y": 7.2,
+      "kind": "monitor"
+    },
+    {
+      "id": "station-store-manager-assistant",
+      "x": 5,
+      "y": 7.2,
+      "kind": "monitor"
+    }
+  ],
+  "props": [
+    {
+      "kind": "board",
+      "x": 0.7,
+      "y": 0.6,
+      "label": "模拟线索与项目资料链"
+    },
+    {
+      "kind": "sofa",
+      "x": 10,
+      "y": 8.8,
+      "label": "体验路线讨论区"
+    },
+    {
+      "kind": "plant",
+      "x": 0.6,
+      "y": 9.2
+    }
+  ],
+  "ceoDesk": {
+    "x": 1,
+    "y": 1.2
+  },
+  "lounge": {
+    "x": 10,
+    "y": 8.8
+  },
+  "entrance": {
+    "x": 11,
+    "y": 9.2
+  }
+}

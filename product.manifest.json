@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "workloom.product/v1",
+  "productId": "workloom-businessmanagementsystem-orca",
+  "role": "industry",
+  "displayName": "全屋智能经营系统 ORCA",
+  "packageName": "business-management-system-orca",
+  "repository": "geniusdapeng-collab/workloom-businessmanagementsystem-orca",
+  "defaultBundle": "smart-home",
+  "demoWorkspaceSlug": "smart-home-demo",
+  "demoMemberNo": "MEM-001",
+  "release": {
+    "appId": "com.workloom.businessmanagementsystem.orca",
+    "channel": "stable",
+    "artifactPrefix": "BusinessManagementSystemORCA",
+    "website": "apps/site"
+  },
+  "desktop": {
+    "portOffset": 675
+  },
+  "clients": {
+    "bPc": {
+      "enabled": true,
+      "entry": "apps/web"
+    },
+    "bMobile": {
+      "enabled": true,
+      "entry": "apps/webb"
+    },
+    "cMobile": {
+      "enabled": true,
+      "entry": "apps/webc"
+    }
+  },
+  "workbench": {
+    "entry": "scripts/business-management.mjs",
+    "mcp": "scripts/business-management-mcp.mjs",
+    "port": 9443,
+    "modelExecution": "host-model",
+    "defaultDataMode": "live"
+  },
+  "provenance": {
+    "copiedFrom": "workloom-ai/workloom-hotel",
+    "sourceCommit": "5a04120a225dc3734415c8cc23e9c5f9474170c0",
+    "copiedAt": "2026-10-08",
+    "license": "Apache-2.0",
+    "industry": "全屋智能门店经营"
+  }
+}

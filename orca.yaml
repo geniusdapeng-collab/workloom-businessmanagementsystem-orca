@@ -1,0 +1,8 @@
+scripts:
+  setup: |
+    node scripts/business-management.mjs doctor
+setupAgentStartupPolicy: wait-for-setup
+defaultTabs:
+  - title: Implementation
+  - title: Store workbench status
+    command: node scripts/business-management.mjs call status
